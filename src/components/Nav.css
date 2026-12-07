@@ -1,0 +1,134 @@
+nav {
+  color: white;
+  height: 100px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  z-index: 999;
+  background-color: #101114a6;
+  width: 100%;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+nav ul li .navLink {
+  color: white;
+  position: relative;
+  display: inline-block;
+  transition: 0.4s;
+}
+nav ul li .navLink::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 1px;
+  bottom: -5px;
+  left: 0;
+  background-color: #a3e4c1;
+  transition: 0.3s;
+}
+nav ul li .navLink.active::after,
+nav ul li .navLink:hover::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  bottom: -5px;
+  left: 0;
+  background-color: #a3e4c1;
+}
+nav ul li .navLink.active,
+nav ul li .navLink:hover {
+  color: #a3e4c1;
+  transform: scale(1.2);
+}
+nav img {
+  width: 70px;
+}
+
+nav .Bars {
+    display: none;
+}
+
+@media (max-width: 992px) {
+  nav {
+    height: 85px;
+    padding: 0 30px;
+    justify-content: space-around;
+  }
+
+  nav img {
+    width: 60px;
+  }
+
+  nav ul {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    height: 75px;
+    justify-content: space-between;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background-color: #101114;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    padding: 25px 0;
+    margin: 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+  }
+
+  nav ul.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  nav .contactBtn {
+    display: none;
+  }
+
+  nav .Bars {
+    display: block;
+    color: white;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    height: 70px;
+    padding: 0 18px;
+  }
+
+  nav img {
+    width: 50px;
+  }
+
+  nav ul {
+    top: 70px;
+    gap: 22px;
+    padding: 22px 0;
+  }
+}

@@ -1,0 +1,20 @@
+ .contactBtn {
+    
+    background-color: #a3e4c1;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+    transition: 0.4s;
+}
+ .contactBtn .btn-icon {
+    margin-left: 15px;
+    width: 20px;
+}
+ .contactBtn:hover {
+    transform: scale(1.1);
+ }
