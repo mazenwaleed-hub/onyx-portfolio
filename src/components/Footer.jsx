@@ -84,7 +84,7 @@ export function Footer() {
           <p>© {new Date().getFullYear()} ONYX Digital. All rights reserved.</p>
 
           <p className="footer-made">
-            Designed & Developed with <span>♥</span>
+            Designed & Developed with <span>MazenWaleed</span>
           </p>
 
           <a href="#Home" className="back-to-top">

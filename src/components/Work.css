@@ -12,6 +12,7 @@
   isolation: isolate;
   overflow: hidden;
   overflow-anchor: none;
+  min-height: 100vh;
 }
 
 /* Header */
