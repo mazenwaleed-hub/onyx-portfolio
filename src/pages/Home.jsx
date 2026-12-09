@@ -1,4 +1,5 @@
 import { About } from "../components/About";
+import { BooksLibrary } from "../components/BooksLibrary";
 import { Contact } from "../components/Contact";
 import { Footer } from "../components/Footer";
 import { Hero } from "../components/Hero";
@@ -11,6 +12,7 @@ export function Home() {
       <Hero />
       <About/>
       <Work />
+      <BooksLibrary/>
       <Contact/>
       <Footer/>
     </>
